@@ -14,7 +14,7 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 
 ## Tecnologías Aplicadas
 
-- [Figma](Figma Framer)
+- [Figma Framer](https://www.figma.com/)
 - HTML5, CSS 3, React-Native
 - Java, Python, C#, JavaScript
 - MySQL, Postgres, Oracle.
