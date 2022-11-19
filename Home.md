@@ -42,8 +42,6 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 ## Módulos
 A continuación te mostramos detalladamente los módulos que incluyen el sistema, puedes seleccionar cualquier módulo para verlo en detalle.
 
-- [Ingresar](Ingresar)
-- [Ajustes](Ajustes)
 - [Usuarios](Usuarios)
 - [Roles Permisos](RolesPermisos)
 - [Sucursales](Sucursales)
