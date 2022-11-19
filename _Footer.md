@@ -1,1 +1,1 @@
-[Volver al menú](Home#módulos)
+[Volver al menú](https://github.com/servisofts/darmotos/wiki#m%C3%B3dulos)
