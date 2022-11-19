@@ -43,7 +43,7 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 ## Módulos
 A continuación te mostramos detalladamente los módulos que incluyen el sistema.
 
-- Usuarios
+- [Usuarios](Usuario)
 - Roles y permisos
 - Sucursales
 - Clientes
