@@ -1,4 +1,4 @@
-<!-- 
+
 ![image](https://user-images.githubusercontent.com/7370358/188764636-3f4781b9-4f4e-4b93-8138-5acb17004cbc.png)
 
 
@@ -14,4 +14,3 @@ Darmotos como empresa no cuenta con un modulo contable financiero en el software
 ![image](https://user-images.githubusercontent.com/7370358/188765420-c16589b5-765e-4517-8ab2-8f3336e01fa9.png)
 
 (Modulo en desarrollo)
--->
