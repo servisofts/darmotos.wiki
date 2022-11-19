@@ -12,4 +12,44 @@ El sistema integrado DarMotos cuenta con innumerables opciones para facilitar la
 
 Este sistema es una herramienta indespensable para lograr un manejo eficiente de la información.
 
+### Tecnologías Aplicadas
+
+- Figma, Framer
+- HTML5, CSS 3, React-Native
+- Java, Python, C#, JavaScript
+- MySQL, Postgres, Oracle.
+- Git, SVN, JSON.
+- Linux server
+- Estructura 
+
+
+### Módulos
+
+- Usuarios
+- Roles y permisos
+- Sucursales
+- Clientes
+<!--
+- Bancos
+- Almacenes
+- Productos
+- Compra
+- Venta
+- Cobranza
+-->
+
+#### Antes de comenzar.
+Con la intención de simplificar el uso del presente documento, es necesario que usted lector, sepa de antemano que cada uno de los procesos que se realizan en el sistema tiene las siguientes opciones comúnes y de esta manera no tener que explicarlas en cada proceso.
+
+#Tareas comúnes:
+
+- Listar.
+- Ver como tabla.
+- Exportar tabla a excel.
+- Regitrar.
+- Editar.
+- Eliminar.
+
+### Ahora podemos comenzar. 
+
 [usuario](usuario)
