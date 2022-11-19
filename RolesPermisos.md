@@ -1,4 +1,5 @@
-file:///home/ruddy/Downloads/188765588-575886e9-4970-434b-aaf6-5b34c01f9985.png
+
+![188765588-575886e9-4970-434b-aaf6-5b34c01f9985](https://user-images.githubusercontent.com/7370358/202836904-ee8ca4b4-6e71-486c-be7a-8e8e3718c3eb.png)
 
 
 Qué es Rol?
