@@ -62,3 +62,26 @@ Para utilizar el sistema es necesario tener una cuenta (Registrada por un admini
 Ingresa al sistema con tu usuario y contraseña.
 
 ![Login](https://user-images.githubusercontent.com/69025139/200258205-c0b0534e-f114-4c78-8e34-2a9014ec3ef6.gif)
+
+### Pantalla principal.
+
+Lo primero que verá una vez ingresado al sistema, será una pantalla con los diferentes íconos según sus permisos asignados.
+
+Hasta la última actualízación de este documento la pantalla principal se ve de esta manera (Según cronograma de desarrollo en la etapa correspondiente).
+
+![WhatsApp Image 2022-11-07 at 2 05 38 AM](https://user-images.githubusercontent.com/7370358/200246624-06918a04-bebe-442c-a98c-34d43dd2b01e.jpeg)
+
+
+## Ajustes
+![image](https://user-images.githubusercontent.com/7370358/188761488-7827c45b-e950-4eee-b9be-9d66bd96a49b.png)
+
+Los ajustes es un logar en constante evolución, ene ste lugar el usuario podá encontrar diferentes herramientas que le ayudarán en la usabilidad del sistema
+
+- El primer ícono de ajuste es el de cambio de tema, éste ícono le sirve para intercalar entre su tema blanco o su tema obscuro, como en el siguiente video.
+
+![CambiarTema](https://user-images.githubusercontent.com/69025139/200252466-c0187ab7-6917-46fe-a6b0-ac840f4dc516.gif)
+
+### Ingresando a Ajustes encontramos los siguientes íconos.
+
+![image](https://user-images.githubusercontent.com/7370358/188761702-56f9e7ea-7ba0-448f-a3c2-47c52e9ebddb.png)
+
