@@ -17,12 +17,23 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 - [Figma Framer](https://www.figma.com/)
 - [Html 5](https://en.wikipedia.org/wiki/HTML5)
 - [CSS 3](https://es.wikipedia.org/wiki/CSS)
-- React-Native
-- Java, Python, C#, JavaScript
-- MySQL, Postgres, Oracle.
-- Git, SVN, JSON.
+- [React Native](https://reactnative.dev/)
+- [Java](https://en.wikipedia.org/wiki/Java_(programming_language))
+- Spark
+- Docker
+- Microservices
+- Python 
+- C#
+- JavaScript
+- MySQL
+- Postgres
+- Oracle
+- Casandra
+- Git
+- SVN
+- JSON
 - Linux server
-- Estructura 
+- Windows server 
 
 ## Antes de comenzar.
 Con la intención de simplificar el uso del presente documento, es necesario que usted lector, sepa de antemano que cada uno de los procesos que se realizan en el sistema tiene las siguientes opciones comúnes y de esta manera no tener que explicarlas en cada proceso.
