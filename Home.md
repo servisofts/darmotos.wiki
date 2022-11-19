@@ -44,7 +44,7 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 A continuación te mostramos detalladamente los módulos que incluyen el sistema.
 
 - [Usuarios](Usuario)
-- [Roles Permisos](Roles Permisos)
+- [Roles Permisos](RolesPermisos)
 - [Sucursales](Sucursales)
 - [Clientes](Clientes)
 <!--
