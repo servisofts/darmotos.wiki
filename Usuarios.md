@@ -1,5 +1,5 @@
-## Usuarios
-![Screenshot 1](./img/usuario_icon.png)
+
+
 
 
  - Para llevar una buena gestion de lo que ocurre en un software
