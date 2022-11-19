@@ -35,7 +35,7 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 - Listar.
 - Ver como tabla.
 - Exportar tabla a excel.
-- Regitrar.
+- Registrar.
 - Editar.
 - Eliminar.
 
