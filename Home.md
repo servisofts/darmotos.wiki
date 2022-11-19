@@ -44,9 +44,9 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 A continuación te mostramos detalladamente los módulos que incluyen el sistema.
 
 - [Usuarios](Usuario)
-- Roles y permisos
-- Sucursales
-- Clientes
+- [Roles Permisos](Roles Permisos)
+- [Sucursales](Sucursales)
+- [Clientes](Clientes)
 <!--
 - Bancos
 - Almacenes
