@@ -2,13 +2,13 @@
 
 Los ajustes es un logar en constante evolución, ene ste lugar el usuario podá encontrar diferentes herramientas que le ayudarán en la usabilidad del sistema
 
-### Cambio de tema
+## Cambio de tema
 Este ícono le sirve para intercalar entre su tema blanco o su tema obscuro, como en el siguiente video.
 
 ![CambiarTema](https://user-images.githubusercontent.com/69025139/200252466-c0187ab7-6917-46fe-a6b0-ac840f4dc516.gif)
 
 
-### Datos del rol
+## Datos del rol
 Es un lugar donde el Administrador de la aplicación podrá registrar los diferentes tipos de datos y documentos para asignar a los diferentes roles de las personas en la app.
 (más adelante te explicaremos como manejamos los roles)
 
