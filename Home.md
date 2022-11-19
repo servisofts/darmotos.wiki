@@ -55,3 +55,10 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 - Venta
 - Cobranza
 -->
+
+
+Para utilizar el sistema es necesario tener una cuenta (Registrada por un adminitrador DM).
+
+Ingresa al sistema con tu usuario y contraseña.
+
+![Login](https://user-images.githubusercontent.com/69025139/200258205-c0b0534e-f114-4c78-8e34-2a9014ec3ef6.gif)
