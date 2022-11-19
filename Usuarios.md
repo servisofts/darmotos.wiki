@@ -1,31 +1,17 @@
 ![usuario_icon](https://user-images.githubusercontent.com/7370358/202836633-c8030183-b5e7-4430-8cac-09f5cea59bef.png)
 
 
- - Para llevar una buena gestion de lo que ocurre en un software
-   informático es indispensable el desarrollo de un módulo de
-   registro, edición, bloqueo, baja y seguimientos de usuarios.
-   <br />
-   <br />
-   En este caso el usuario administrador ingresa al apartado usuarios:
-   <br />
+Para llevar una buena gestion de lo que ocurre en un software informático es indispensable el desarrollo de un módulo de registro, edición, bloqueo, baja y seguimientos de usuarios.
+
+En este caso el usuario administrador ingresa al apartado usuarios, al ingresar podrá ver un listado de los usuarios del sistema y si tiene los respectivos permisos, podrá crear nuevos y ver en forma de tabla.
    
-   <br />
-   <br />
-   Al ingresar odrá ver un listado de los usuarios del sistema y si tiene los respectivos permisos, 
-   podra crear nuevos y ver en forma de tabla.
-   <br />
-   <br />
 
 ![b5066820-2194-4e3c-91d3-6bc26d99b67b](https://user-images.githubusercontent.com/7370358/200258195-361cb262-09eb-4402-bd4f-b2367286fa5a.jpeg)
    
             
-   Al seleccionar un usuario podrá dirigirse hasta su perfil, donde podra cambiar su foto, y su respectiva información segun su rol en el sistema,
-   ya se una cliente, un empleado un administrador o alguno otro nuevo creado por alguna necesidad futura.
-   <br />
-   <br />
-   ![55152571-db39-4903-937e-6387ac135c68](https://user-images.githubusercontent.com/7370358/200258512-09d458d4-284f-4c1e-ae38-504bf2510732.jpeg)
-   <br />
-   <br />
+Al seleccionar un usuario podrá dirigirse hasta su perfil, donde podra cambiar su foto, y su respectiva información segun su rol en el sistema, ya se una cliente, un empleado un administrador o alguno otro nuevo creado por alguna necesidad futura.
+
+![55152571-db39-4903-937e-6387ac135c68](https://user-images.githubusercontent.com/7370358/200258512-09d458d4-284f-4c1e-ae38-504bf2510732.jpeg)
    
 ## Registrar un Usuario
 
