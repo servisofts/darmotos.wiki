@@ -1,3 +1,4 @@
+- [Home](Home)
 - [Ingresar](Ingresar)
 - [Ajustes](Ajustes)
 - [Usuarios](Usuarios)
