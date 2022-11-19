@@ -1,3 +1,6 @@
+file:///home/ruddy/Downloads/188765588-575886e9-4970-434b-aaf6-5b34c01f9985.png
+
+
 Qué es Rol?
 
 El rol es el papel o función que alguien o algo representa o desempeña, por voluntad propia o por imposición. La palabra, como tal, proviene del inglés  role, que significa 'papel de un actor', y este a su vez viene del francés rôle.
