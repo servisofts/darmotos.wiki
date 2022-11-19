@@ -1,6 +1,6 @@
 # Servisofts - Darmotos
 
-![Screenshot 1](./app/public/logo512.png)
+![logo512](https://user-images.githubusercontent.com/7370358/202835267-72b2f81d-4183-4018-8eca-c552a3f7c446.png)
 
 ## Introducción
 
