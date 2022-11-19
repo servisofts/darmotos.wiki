@@ -40,23 +40,6 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 - Eliminar.
 
 
-## Módulos
-A continuación te mostramos detalladamente los módulos que incluyen el sistema.
-
-- [Usuarios](Usuarios)
-- [Roles Permisos](RolesPermisos)
-- [Sucursales](Sucursales)
-- [Clientes](Clientes)
-<!--
-- Bancos
-- Almacenes
-- Productos
-- Compra
-- Venta
-- Cobranza
--->
-
-
 Para utilizar el sistema es necesario tener una cuenta (Registrada por un adminitrador DM).
 
 Ingresa al sistema con tu usuario y contraseña.
@@ -84,4 +67,20 @@ Los ajustes es un logar en constante evolución, ene ste lugar el usuario podá 
 ### Ingresando a Ajustes encontramos los siguientes íconos.
 
 ![image](https://user-images.githubusercontent.com/7370358/188761702-56f9e7ea-7ba0-448f-a3c2-47c52e9ebddb.png)
+
+## Módulos
+A continuación te mostramos detalladamente los módulos que incluyen el sistema.
+
+- [Usuarios](Usuarios)
+- [Roles Permisos](RolesPermisos)
+- [Sucursales](Sucursales)
+- [Clientes](Clientes)
+<!--
+- Bancos
+- Almacenes
+- Productos
+- Compra
+- Venta
+- Cobranza
+-->
 
