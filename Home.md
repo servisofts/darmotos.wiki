@@ -82,7 +82,8 @@ Los ajustes es un logar en constante evolución, ene ste lugar el usuario podá 
 ![CambiarTema](https://user-images.githubusercontent.com/69025139/200252466-c0187ab7-6917-46fe-a6b0-ac840f4dc516.gif)
 
 
-Datos del rol: Datos del rol es un lugar donde el Administrador de la aplicación podrá registrar los diferentes tipos de datos y documentos para asignar a los diferentes roles de las personas en la app.
+## Datos del rol
+Es un lugar donde el Administrador de la aplicación podrá registrar los diferentes tipos de datos y documentos para asignar a los diferentes roles de las personas en la app.
 (más adelante te explicaremos como manejamos los roles)
 
 Al ingresar a este ícono verás el listado de todos los datos y documentos registrados por los administradores del sistema, como vemos en la siguiente imagen:
