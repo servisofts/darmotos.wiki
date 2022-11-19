@@ -19,21 +19,21 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 - [CSS 3](https://es.wikipedia.org/wiki/CSS)
 - [React Native](https://reactnative.dev/)
 - [Java](https://en.wikipedia.org/wiki/Java_(programming_language))
-- Spark
-- Docker
-- Microservices
-- Python 
-- C#
-- JavaScript
-- MySQL
-- Postgres
-- Oracle
-- Casandra
-- Git
-- SVN
-- JSON
-- Linux server
-- Windows server 
+- [Spark](https://spark.apache.org/)
+- [Docker](https://www.docker.com/)
+- [Microservices](https://microservices.io/)
+- [Python](https://www.python.org/)
+- [C#](https://learn.microsoft.com/en-us/dotnet/csharp/)
+- [JavaScript](https://www.javascript.com/)
+- [MySQL]()
+- [Postgres]()
+- [Oracle]()
+- [Casandra]()
+- [Git]()
+- [SVN]()
+- [JSON]()
+- [Linux server]()
+- [Windows server]()
 
 ## Antes de comenzar.
 Con la intención de simplificar el uso del presente documento, es necesario que usted lector, sepa de antemano que cada uno de los procesos que se realizan en el sistema tiene las siguientes opciones comúnes y de esta manera no tener que explicarlas en cada proceso.
