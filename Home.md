@@ -27,10 +27,10 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 - [JSON](https://www.json.org/json-en.html)
 - [Linux server](https://ubuntu.com/)
 
-## Antes de comenzar.
+## Antes de comenzar
 Con la intención de simplificar el uso del presente documento, es necesario que usted lector, sepa de antemano que cada uno de los procesos que se realizan en el sistema tiene las siguientes opciones comúnes y de esta manera no tener que explicarlas en cada proceso.
 
-## Tareas comúnes:
+## Tareas comúnes
 
 - Listar.
 - Ver como tabla.
@@ -46,7 +46,7 @@ Ingresa al sistema con tu usuario y contraseña.
 
 ![Login](https://user-images.githubusercontent.com/69025139/200258205-c0b0534e-f114-4c78-8e34-2a9014ec3ef6.gif)
 
-### Pantalla principal.
+## Pantalla principal.
 
 Lo primero que verá una vez ingresado al sistema, será una pantalla con los diferentes íconos según sus permisos asignados.
 
@@ -64,7 +64,7 @@ Los ajustes es un logar en constante evolución, ene ste lugar el usuario podá 
 
 ![CambiarTema](https://user-images.githubusercontent.com/69025139/200252466-c0187ab7-6917-46fe-a6b0-ac840f4dc516.gif)
 
-### Ingresando a Ajustes encontramos los siguientes íconos.
+## Ingresando a Ajustes encontramos los siguientes íconos.
 
 ![image](https://user-images.githubusercontent.com/7370358/188761702-56f9e7ea-7ba0-448f-a3c2-47c52e9ebddb.png)
 
