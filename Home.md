@@ -64,10 +64,6 @@ Los ajustes es un logar en constante evolución, ene ste lugar el usuario podá 
 
 ![CambiarTema](https://user-images.githubusercontent.com/69025139/200252466-c0187ab7-6917-46fe-a6b0-ac840f4dc516.gif)
 
-## Ingresando a Ajustes encontramos los siguientes íconos.
-
-![image](https://user-images.githubusercontent.com/7370358/188761702-56f9e7ea-7ba0-448f-a3c2-47c52e9ebddb.png)
-
 ## Módulos
 A continuación te mostramos detalladamente los módulos que incluyen el sistema.
 
