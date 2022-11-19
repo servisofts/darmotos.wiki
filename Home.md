@@ -1,1 +1,2 @@
-Welcome to the darmotos wiki!
+Welcome to the darmotos wiki
+[usuario](usuario)
