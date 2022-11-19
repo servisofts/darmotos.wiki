@@ -46,6 +46,7 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 - [Roles Permisos](RolesPermisos)
 - [Sucursales](Sucursales)
 - [Clientes](Clientes)
+- [Contabilidad](Contabilidad)
 <!--
 - Bancos
 - Almacenes
