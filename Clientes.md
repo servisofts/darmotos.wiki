@@ -18,7 +18,7 @@ Puede ser prospecto:
 Si te fijas, estos usuarios estan registrados en el sistema como clientes pero en realidad no lo són hasta que realicen al menos una compra en la tienda. Una vez realiza su compra ya se lo podrá ver en el reporte de clientes. 
 
 
-# Registro de cliente Cliente
+# Registro de cliente
 
 Y nos solicita los datos y documentos parametrizados para el rol clientes.
 Este es un modulo indispensable para el sistema por el cual mostraremos diferentes tipos de reportes que seguiremos detallando mas adelante.
