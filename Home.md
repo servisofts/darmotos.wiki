@@ -22,8 +22,21 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 - Linux server
 - Estructura 
 
+## Antes de comenzar.
+Con la intención de simplificar el uso del presente documento, es necesario que usted lector, sepa de antemano que cada uno de los procesos que se realizan en el sistema tiene las siguientes opciones comúnes y de esta manera no tener que explicarlas en cada proceso.
+
+##Tareas comúnes:
+
+- Listar.
+- Ver como tabla.
+- Exportar tabla a excel.
+- Regitrar.
+- Editar.
+- Eliminar.
+
 
 ## Módulos
+A continuación te mostramos detalladamente los módulos que incluyen el sistema.
 
 - Usuarios
 - Roles y permisos
@@ -37,19 +50,3 @@ Este sistema es una herramienta indespensable para lograr un manejo eficiente de
 - Venta
 - Cobranza
 -->
-
-## Antes de comenzar.
-Con la intención de simplificar el uso del presente documento, es necesario que usted lector, sepa de antemano que cada uno de los procesos que se realizan en el sistema tiene las siguientes opciones comúnes y de esta manera no tener que explicarlas en cada proceso.
-
-##Tareas comúnes:
-
-- Listar.
-- Ver como tabla.
-- Exportar tabla a excel.
-- Regitrar.
-- Editar.
-- Eliminar.
-
-## Ahora podemos comenzar. 
-
-[usuario](usuario)
