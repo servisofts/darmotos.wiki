@@ -20,7 +20,7 @@ Si te fijas, estos usuarios estan registrados en el sistema como clientes pero e
 
 # Registro de cliente
 
-Y nos solicita los datos y documentos parametrizados para el rol clientes.
+Nos solicita los datos y documentos parametrizados para el rol clientes.
 Este es un modulo indispensable para el sistema por el cual mostraremos diferentes tipos de reportes que seguiremos detallando mas adelante.
 
 ![RegistroCliente](https://user-images.githubusercontent.com/69025139/200261219-8ddc4c91-f318-4634-a14a-1566da686488.gif)
