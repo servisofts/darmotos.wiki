@@ -1,24 +1,3 @@
-Datos del rol: Datos del rol es un lugar donde el Administrador de la aplicación podrá registrar los diferentes tipos de datos y documentos para asignar a los diferentes roles de las personas en la app.
-(más adelante te explicaremos como manejamos los roles)
-
-Al ingresar a este ícono verás el listado de todos los datos y documentos registrados por los administradores del sistema, como vemos en la siguiente imagen:
-
-![image](https://user-images.githubusercontent.com/7370358/188762084-5631f63d-47b7-49cc-9897-bab0dfb5c665.png)
-
-Dependiendo de nuestro nivel de permisos podremos crear nuevos datos y documentos, editar los actuales, eliminar y ver en forma de tabla para exportar a excel.
-
-![image](https://user-images.githubusercontent.com/7370358/188762235-842949de-1347-4f42-bacf-ef872ccf857f.png)
-
-Los campos necesarios para un Dato o documento son los siguientes:
-
-- Descripcion: Nombre a mostrar del dato o documento.
-- Observación: Una explicación breve del dato o documento.
-- Tipo: El tipo de dato a solicitar, puede ser un número, un texto, una fecha, imagen, documento, ect...
-- Requerido: Al momento de guardar los datos solicitados si este campo es requerido no y lo dejan en blanco el sistema dará una advertencia.
-- Caducable: Son daatos o documentos que caducan en el tiempo como la cédula de identidad.
-
-
-
 Qué es Rol?
 
 El rol es el papel o función que alguien o algo representa o desempeña, por voluntad propia o por imposición. La palabra, como tal, proviene del inglés  role, que significa 'papel de un actor', y este a su vez viene del francés rôle.
