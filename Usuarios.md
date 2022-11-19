@@ -1,5 +1,4 @@
-
-
+![usuario_icon](https://user-images.githubusercontent.com/7370358/202836633-c8030183-b5e7-4430-8cac-09f5cea59bef.png)
 
 
  - Para llevar una buena gestion de lo que ocurre en un software
