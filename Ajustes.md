@@ -1,4 +1,3 @@
-## Ajustes
 ![image](https://user-images.githubusercontent.com/7370358/188761488-7827c45b-e950-4eee-b9be-9d66bd96a49b.png)
 
 Los ajustes es un logar en constante evolución, ene ste lugar el usuario podá encontrar diferentes herramientas que le ayudarán en la usabilidad del sistema
