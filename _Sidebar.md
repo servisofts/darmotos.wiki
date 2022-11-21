@@ -5,3 +5,4 @@
 - [Roles Permisos](RolesPermisos)
 - [Sucursales](Sucursales)
 - [Clientes](Clientes)
+- [Bancos](Bancos)
