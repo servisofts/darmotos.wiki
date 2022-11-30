@@ -1,3 +1,30 @@
 ![image](https://user-images.githubusercontent.com/7370358/204728169-1873d079-cf6e-4de5-b229-979da040761d.png)
 
+**Que es un producto?**
+Del latín productus, se conoce como producto a aquello que ha sido fabricado (es decir, producido). Esta definición del término es bastante amplia y permite que objetos muy diversos se engloben dentro del concepto genérico de producto. De esta manera, una mesa, un libro y una computadora, por ejemplo, son productos.
+
 ![image](https://user-images.githubusercontent.com/7370358/204728833-5641fdee-3427-463b-8777-6b01d9c2dd7d.png)
+
+**Tipos de productos**
+
+![image](https://user-images.githubusercontent.com/7370358/204729133-7847c7bf-eaaf-44df-9ac4-beff72d3d3b7.png)
+
+Los tipos de productos 
+
+
+**Datos para los tipos de productos**
+
+![image](https://user-images.githubusercontent.com/7370358/204728957-d4f488ee-e024-4339-b594-3edff49ea92b.png)
+
+**Marcas**
+
+![image](https://user-images.githubusercontent.com/7370358/204729009-e4f0fe19-1cc8-471b-89cc-c454d6b79aa4.png)
+
+**Modelos**
+
+![image](https://user-images.githubusercontent.com/7370358/204729053-989f2f77-d98f-4fa2-bad0-5fda31ee4636.png)
+
+**Productos**
+
+![image](https://user-images.githubusercontent.com/7370358/204729096-19b215f8-eb76-4808-ad6b-961a04bc1281.png)
+
