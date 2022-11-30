@@ -40,6 +40,11 @@ Con la intención de simplificar el uso del presente documento, es necesario que
 - Eliminar.
 
 ## Módulos
+
+Los siguientes módulos fueron pactados bajo contrato
+
+![Screenshot from 2022-11-30 02-39-42](https://user-images.githubusercontent.com/7370358/204725691-6ab138d9-5bc4-46d4-8c3a-ea1241c21e52.png)
+
 A continuación te mostramos detalladamente los módulos que incluyen el sistema, puedes seleccionar cualquier módulo para verlo en detalle.
 
 - [Usuarios](Usuarios)
@@ -48,7 +53,6 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 - [Clientes](Clientes)
 - [Bancos](Bancos)
 <!--
-- Bancos
 - Almacenes
 - Productos
 - Compra
