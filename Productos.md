@@ -10,7 +10,21 @@ Nuestro módulo de productos cuenta con las siguientes características.
 
 ![image](https://user-images.githubusercontent.com/7370358/204729133-7847c7bf-eaaf-44df-9ac4-beff72d3d3b7.png)
 
-Los tipos de productos 
+Sabiendo lo amplia de la definicíon es que se opta por clasificar a  los productos en diferentes tipos:
+
+![image](https://user-images.githubusercontent.com/7370358/204731830-dfc9c7cf-47c6-4fba-adce-379f28ec361f.png)
+
+Al ingresar a cualquier tipo,  usted podra seleccionar que tipo de dato requiere el tipo seleccionado.
+Para explicar de mejor manera, si usted esta  creando un tipo de dato Guante, deberá seleccionar los  tipos de datos que caracterizen aun guante, por ejemplo:
+
+![image](https://user-images.githubusercontent.com/7370358/204732646-11c34047-f0d3-4c60-aa9f-ad9c675ec4f6.png)
+
+Sin embargo si usted  crea un tipo motocicleta:
+
+![image](https://user-images.githubusercontent.com/7370358/204732739-66665762-d826-4c05-957e-23fe035c31dc.png)
+
+( Entiendo que las motocicletas tambien tiene tallas, pero es solo un ejemplo.)
+
 
 
 **Datos para los tipos de productos**
