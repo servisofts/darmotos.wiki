@@ -46,14 +46,17 @@ La marca es el identificador comercial de los bienes y servicios que ofrece una 
 
 En este proceso, tendremos el registro de toda marca con la que trabajamos en la empresa, desde marcas de guantes hasta de motores, motocicletas, tec.
 
-![image](https://user-images.githubusercontent.com/7370358/204733889-23755717-534e-4251-91c1-22a09feba5e3.png)
+![image](https://user-images.githubusercontent.com/7370358/204734161-e3de0dcd-0edc-4aa7-a8ef-b63f74be276c.png)
 
-
-
+Esto tienes que hacer porque al momento de hacer la compra de un producto,  tienes que seleccionar su marca.
 
 **Modelos**
 
 ![image](https://user-images.githubusercontent.com/7370358/204729053-989f2f77-d98f-4fa2-bad0-5fda31ee4636.png)
+
+El término modelo hace referencia a la representación en pequeño de alguna cosa o, vestido diseñado y confeccionado por un modisto o casa de costura. La palabra modelo es el objeto, aparato o construcción realizada conforme a un diseño, por ejemplo: el auto de Toyota del año 2015.
+
+En este proceso usted prodrá regitrar modelos para cada una de sus marcas.
 
 **Productos**
 
