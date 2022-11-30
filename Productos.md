@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/7370358/204728169-1873d079-cf6e-4de5-b229-979da040761d.png)
 
-**Que es un producto?**
+#**Que es un producto?**
 Del latín productus, se conoce como producto a aquello que ha sido fabricado (es decir, producido). Esta definición del término es bastante amplia y permite que objetos muy diversos se engloben dentro del concepto genérico de producto. De esta manera, una mesa, un libro y una computadora, por ejemplo, son productos.
 Nuestro módulo de productos cuenta con las siguientes características.
 
