@@ -42,6 +42,15 @@ Los datos anteriormente seleccionados fueron registrados en este proceso, usted 
 
 ![image](https://user-images.githubusercontent.com/7370358/204729009-e4f0fe19-1cc8-471b-89cc-c454d6b79aa4.png)
 
+La marca es el identificador comercial de los bienes y servicios que ofrece una empresa y los diferencia de los de la competencia. La marca identifica al producto o servicio que se ofrece en el mercado y permite que los consumidores lo reconozcan.
+
+En este proceso, tendremos el registro de toda marca con la que trabajamos en la empresa, desde marcas de guantes hasta de motores, motocicletas, tec.
+
+![image](https://user-images.githubusercontent.com/7370358/204733889-23755717-534e-4251-91c1-22a09feba5e3.png)
+
+
+
+
 **Modelos**
 
 ![image](https://user-images.githubusercontent.com/7370358/204729053-989f2f77-d98f-4fa2-bad0-5fda31ee4636.png)
