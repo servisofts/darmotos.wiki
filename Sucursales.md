@@ -1,5 +1,6 @@
 
-![Screenshot from 2022-11-30 02-35-00](https://user-images.githubusercontent.com/7370358/204724828-004acd5a-a83d-4759-b5e1-163e60ae8cea.png)
+![Screenshot from 2022-11-30 02-35-57](https://user-images.githubusercontent.com/7370358/204724917-4e9aabfa-ace4-450d-8d62-6b1424e4f1f8.png)
+
 
 
 En este icono podra administrar todas las sucursales que guste
