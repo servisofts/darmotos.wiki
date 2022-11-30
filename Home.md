@@ -48,11 +48,11 @@ Los siguientes módulos fueron pactados bajo contrato
 A continuación te mostramos detalladamente los módulos que incluyen el sistema, puedes seleccionar cualquier módulo para verlo en detalle.
 
 **Etapa 1**
-- [ ] [Usuarios](Usuarios)
-- [Roles Permisos](RolesPermisos)
-- [Sucursales](Sucursales)
-- [Clientes](Clientes)
-- [Bancos](Bancos)
+- [X] [Usuarios](Usuarios)
+- [X] [Roles Permisos](RolesPermisos)
+- [X] [Sucursales](Sucursales)
+- [X] [Clientes](Clientes)
+- [X] [Bancos](Bancos)
 
 **Etapa 2**
 - [Almacenes](Almacenes)
