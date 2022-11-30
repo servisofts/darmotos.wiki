@@ -56,6 +56,9 @@ Esto tienes que hacer porque al momento de hacer la compra de un producto,  tien
 
 El término modelo hace referencia a la representación en pequeño de alguna cosa o, vestido diseñado y confeccionado por un modisto o casa de costura. La palabra modelo es el objeto, aparato o construcción realizada conforme a un diseño, por ejemplo: el auto de Toyota del año 2015.
 
+![image](https://user-images.githubusercontent.com/7370358/204734842-498a8e36-cffe-43b8-b58e-1d048fff38a4.png)
+
+
 En este proceso usted prodrá regitrar modelos para cada una de sus marcas.
 
 **Productos**
