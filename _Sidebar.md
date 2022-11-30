@@ -6,3 +6,6 @@
 - [Sucursales](Sucursales)
 - [Clientes](Clientes)
 - [Bancos](Bancos)
+- [Almacenes](Almacenes)
+- [Productos](Productos)
+- [Compra](Compra)
