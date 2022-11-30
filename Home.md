@@ -55,9 +55,9 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 - [X] [Bancos](Bancos)
 
 **Etapa 2**
-- [Almacenes](Almacenes)
-- [Productos](Productos)
-- [Compra](Compra)
+- [X] [Almacenes](Almacenes)
+- [X] [Productos](Productos)
+- [ ] [Compra](Compra)
 <!--
 - Venta
 - Cobranza
