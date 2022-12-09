@@ -12,3 +12,46 @@ La compra es la acción mediante la que un agente (el comprador), adquiere un bi
 ![2038948](https://user-images.githubusercontent.com/7370358/206630251-0d441903-9019-4f87-8c83-89673a98d1cf.png)
 
 Una cotización es un documento en el que se establece el costo a pagar por un producto o servicio. El precio final determina la cantidad que deberá pagar tu comprador o cliente, quien puede considerar este factor como la información más relevante de la cotización de tu proyecto.
+
+Procedimiento
+
+Bienvenido al módulo de compras.
+
+Este módulo es indispensable en nuestro sistema, sin el no tenemos el control de nuestras compras, pero para qué hacer una compra?
+
+Desde los productos que vendemos, hasta el material de oficina ingresa a nuestra empresa por medio de una compra. 
+
+Realizar una compra es un proceso muy sencillo si se está bien organizado, es por esto que es recomendable seguir un conjunto de pasos para realizar una compra exitosa.
+
+A continuación te explicamos los pasos a sguir para realizar una compra.
+
+Cotización:
+
+La cotización se la puede usar a favor de diferentes maneras, la mas usada es exigir varias cotizciones de diferentes proveedores para un mismo producto, para luego analizar cual es la mas conveniente basandanos en el factor precio/calidad.
+
+Nuestro servicio de cotización va un poco mas allá y se nos ocurrió dar la opcion de crear una cotizacion multi-usuario si asi se lo precisa. 
+
+Imaginemos que necesitamos hacer compra de material de limpieza para la empresa, un encargado con los permisos necesarios podrá ingresar al sistema y abrir una cotización para comprar material de limpiza y agregar a los usuarios que interactuan con la cotizacion, por ejemplo:
+
+- El creador de la cotizacion (Admin)
+- La persona encargada del meterial de limpieza
+- El ejecutivo de finzas
+- Alguno mas que se necesite.
+
+(Como un grupo de whatsapp)
+
+Un administrador de la cotizacion puede volver administrador a cualquier otro integrante.
+Solo los administradores de cotización puede aprobar la cotización para realizar una compra, pero entonces. Para que están los demas usuarios?
+
+Los demas usuarios podrán ingresar a la cotización para agregar pedidos, mantendremos un historico de todos los usuarios que van solicitando pedidos en la cotización, los administradores pueden ir denegando pedidos, al final se quedará con la cotizacion ideal y se aprobará para la compra.
+
+
+Plan de pagos:
+
+Una vez analizada y aprobada la cotización se pasa a realizar el pago.
+
+En la mayoría de los casos se paga la compra en el momento, es por esto que el sistema nos muestra una cota en la fecha actual con el total del monto a pagar.
+
+Si en ese momento negociamos un plan de pagos, podremos agregar mas cuotas y repartir el monto total, una vez configurado el plan de pagos se procede con la compra.
+
+
