@@ -25,6 +25,12 @@ Realizar una compra es un proceso muy sencillo si se está bien organizado, es p
 
 A continuación te explicamos los pasos a sguir para realizar una compra.
 
+Basamos la estructura de la compra en base a la siguiente factura validada por impuestos nacionales.
+
+[0fe2a9fe-3fca-4926-b81b-0dc9748e4c98.pdf](https://github.com/servisofts/darmotos/files/10199412/0fe2a9fe-3fca-4926-b81b-0dc9748e4c98.pdf)
+
+
+
 Cotización:
 
 La cotización se la puede usar a favor de diferentes maneras, la mas usada es exigir varias cotizciones de diferentes proveedores para un mismo producto, para luego analizar cual es la mas conveniente basandanos en el factor precio/calidad.
