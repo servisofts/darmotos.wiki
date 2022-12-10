@@ -27,7 +27,7 @@ A continuación te explicamos los pasos a sguir para realizar una compra.
 
 Basamos la estructura de la compra en base a la siguiente factura validada por impuestos nacionales.
 
-[0fe2a9fe-3fca-4926-b81b-0dc9748e4c98.pdf](https://github.com/servisofts/darmotos/files/10199412/0fe2a9fe-3fca-4926-b81b-0dc9748e4c98.pdf)
+![Screenshot from 2022-12-10 03-23-10](https://user-images.githubusercontent.com/7370358/206837944-639d3e54-065d-4ca4-9b19-51f5dbf6b4d8.png)
 
 
 
