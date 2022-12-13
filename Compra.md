@@ -9,7 +9,7 @@ La compra es la acción mediante la que un agente (el comprador), adquiere un bi
 
 **Que es la cotizacion?**
 
-![2038948](https://user-images.githubusercontent.com/7370358/206630251-0d441903-9019-4f87-8c83-89673a98d1cf.png)
+![Screenshot from 2022-12-12 23-25-47](https://user-images.githubusercontent.com/7370358/207219183-eefaacbf-c96b-4e82-ba39-18bac88793af.png)
 
 Una cotización es un documento en el que se establece el costo a pagar por un producto o servicio. El precio final determina la cantidad que deberá pagar tu comprador o cliente, quien puede considerar este factor como la información más relevante de la cotización de tu proyecto.
 
