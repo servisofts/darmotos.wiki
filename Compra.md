@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/7370358/204728169-1873d079-cf6e-4de5-b229-979da040761d.png)
+![Screenshot from 2022-12-12 23-22-21](https://user-images.githubusercontent.com/7370358/207218747-934ef0da-7490-4d86-89e0-a4caf122b1f1.png)
 
 **Que es la compra?**
 
