@@ -33,6 +33,9 @@ Basamos la estructura de la compra en base a la siguiente factura validada por i
 
 Cotización:
 
+![WhatsApp Image 2022-12-12 at 23 41 18](https://user-images.githubusercontent.com/7370358/207221147-822edbac-548d-4320-9ad1-ed56ccd27dcc.jpeg)
+
+
 La cotización se la puede usar a favor de diferentes maneras, la mas usada es exigir varias cotizciones de diferentes proveedores para un mismo producto, para luego analizar cual es la mas conveniente basandanos en el factor precio/calidad.
 
 Nuestro servicio de cotización va un poco mas allá y se nos ocurrió dar la opcion de crear una cotizacion multi-usuario si asi se lo precisa. 
@@ -43,6 +46,11 @@ Imaginemos que necesitamos hacer compra de material de limpieza para la empresa,
 - La persona encargada del meterial de limpieza
 - El ejecutivo de finzas
 - Alguno mas que se necesite.
+
+
+https://user-images.githubusercontent.com/7370358/207221635-fe2620e8-eb52-43cf-8e3a-dce89456b536.mp4
+
+
 
 (Como un grupo de whatsapp)
 
