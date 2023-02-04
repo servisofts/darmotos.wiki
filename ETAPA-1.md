@@ -21,3 +21,7 @@ Ambas partes firman la presente acta en señal de conformidad y aceptación.
 **Luci Cabezas Argote** [Representante legal de Darmotos Srl.]
 
 
+[Acta de entrega de primer borrador.pdf](https://github.com/servisofts/darmotos/files/10607846/Acta.de.entrega.de.primer.borrador.pdf)
+
+
+
