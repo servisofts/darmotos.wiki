@@ -12,5 +12,12 @@ Ambas partes acuerdan seguir trabajando en conjunto para asegurarse de que el si
 
 Ambas partes firman la presente acta en señal de conformidad y aceptación.
 
+
+![8c0005e7-b86b-4c27-ba5f-3900b45fcce0](https://user-images.githubusercontent.com/7370358/216751617-3e9adfb7-1bf0-4080-8451-2e95a03cf511.jpg)
+
+
+
 **Ricardo Paz Demiquel** [Representante legal de Servisofts Srl]
 **Luci Cabezas Argote** [Representante legal de Darmotos Srl.]
+
+
