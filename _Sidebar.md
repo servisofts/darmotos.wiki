@@ -9,3 +9,4 @@
 - [Almacenes](Almacenes)
 - [Productos](Productos)
 - [Compra](Compra)
+- [Venta](Venta)
