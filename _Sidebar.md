@@ -10,3 +10,4 @@
 - [Productos](Productos)
 - [Compra](Compra)
 - [Venta](Venta)
+- [Diagrama-secuencial](Diagrama secuencial)
