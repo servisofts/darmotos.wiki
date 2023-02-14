@@ -64,4 +64,5 @@ En este proceso usted prodrá regitrar modelos para cada una de sus marcas.
 **Productos**
 
 ![image](https://user-images.githubusercontent.com/7370358/204729096-19b215f8-eb76-4808-ad6b-961a04bc1281.png)
+![ezgif-1-52cf16ba26](https://user-images.githubusercontent.com/35882906/218755333-3242dc1b-ba15-48cb-9e5e-56696074816d.gif)
 
