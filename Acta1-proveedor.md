@@ -25,6 +25,7 @@
 
 8. **Verificar la capacidad de edición de los datos del proveedor:** modificar los datos de un proveedor registrado y verificar que los cambios se hayan guardado correctamente.
 
-9. **Verificar la capacidad de eliminación de un proveedor:** eliminar el registro de un proveedor y verificar que el proveedor haya sido eliminado correctamente del sistema.
 
-Una vez que se hayan completado estas pruebas, se puede generar un acta de pruebas para registrar los resultados y cualquier problema encontrado durante las pruebas. Esta información puede ser útil para identificar áreas que requieren mejoras y para ayudar a garantizar la calidad del sistema Darmotos.
+A continuación puedes ver la siguiente etapa:
+
+Etapa de compras 
