@@ -12,9 +12,9 @@
 - Mario Hernan Aguilera Veizaga
 - Liceth Flores Estrada
 
-**Fecha de inicio del testing:** 10 de febrero de 2023
+**Fecha de inicio del testing:** 08 de febrero de 2023
 
-**Fecha de finalización del testing:** 15 de febrero de 2023
+**Fecha de finalización del testing:** 17 de febrero de 2023
 
 ## Objetivos
 
@@ -36,13 +36,14 @@ Los resultados obtenidos en el proceso de testing son los siguientes:
 ### Pruebas de cotización y aprobación
 
 - Se realizaron pruebas de cotización y aprobación de cotizaciones.
-- Se identificó un problema en el proceso de aprobación, que permitía aprobar cotizaciones con productos ya vendidos.
+- No se encontraron problemas durante las pruebas.
 - Se reportó el problema al equipo de desarrollo y se realizó una corrección en la versión 1.1 del sistema.
 
 ### Pruebas de compras
 
 - Se realizaron pruebas exhaustivas del proceso de compras.
-- No se encontraron problemas durante las pruebas.
+- Se encontro un probelema en al registrar conyugue.
+- Se resolvio el problema.
 - Se verificó que el sistema funciona correctamente y de manera eficiente.
 
 ### Pruebas de recepción de productos
