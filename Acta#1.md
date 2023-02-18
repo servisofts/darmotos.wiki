@@ -6,7 +6,11 @@
 
 **Versión del sistema:** 1.0
 
-**Responsables de testing:** Roy Ruddy Paz Demiquel, Ricardo Paz Demiquel, Mario Hernan Aguilera Veizaga, Liceth Flores Estrada
+**Responsables de testing:** 
+- Roy Ruddy Paz Demiquel
+- Ricardo Paz Demiquel
+- Mario Hernan Aguilera Veizaga
+- Liceth Flores Estrada
 
 **Fecha de inicio del testing:** 10 de febrero de 2023
 
