@@ -47,6 +47,13 @@ Cuando abres una caja, lo primero que debes hacer es asegurarte de que cuente co
 
 Una vez que hayas verificado el efectivo en la caja, podrás comenzar a recibir pagos de tus clientes y gestionar los movimientos de efectivo en la caja. Todos los movimientos que realices en el punto de venta, incluyendo pagos, devoluciones y ajustes, se registrarán en la caja correspondiente.
 
+![image](https://user-images.githubusercontent.com/7370358/226513916-35f90a00-c8fb-413a-9a66-e447b77fc689.png)
+
+El movimiento de apertura es 0 porque en el cierre anterior la caja de cerró con 0, En caso de que la caja se cierre en otro monto, ese monto sería el monto de apertura de esta caja. 
+
+## Eventos de la caja
+
+
 Recuerda que la caja es solo el nombre que se asigna a los movimientos de un punto de venta. Esto significa que la caja no es un objeto físico, sino una herramienta para gestionar el efectivo y los pagos en un punto de venta específico.
 
 En resumen, abrir una caja en Darmotos es un proceso sencillo que te permitirá gestionar de manera eficiente los pagos y movimientos de efectivo en tus puntos de venta. Asegúrate de seguir los pasos correctamente y de registrar todos los movimientos de efectivo en la caja correspondiente para una gestión adecuada de tus fondos.
