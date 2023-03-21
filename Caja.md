@@ -29,6 +29,16 @@ Ingresa al icono de caja en el menú principal.
 
 ![image](https://user-images.githubusercontent.com/7370358/226512251-f2fe85dd-3195-4589-b45e-0ac444c957ba.png)
 
+Selecciona la sucursal donde te encuentres
+
+![image](https://user-images.githubusercontent.com/7370358/226512392-bb01b8ee-befb-4c9b-b994-518812d966a5.png)
+
+Selecciona el punto de venta
+
+![image](https://user-images.githubusercontent.com/7370358/226512432-8b5d451f-ee56-4992-aabd-ff5d30794fd8.png)
+
+
+
 Cuando abres una caja, lo primero que debes hacer es asegurarte de que cuente con la cantidad de efectivo que fue cerrada en la caja anterior. Esto es importante para garantizar una gestión adecuada de los fondos y evitar errores.
 
 Una vez que hayas verificado el efectivo en la caja, podrás comenzar a recibir pagos de tus clientes y gestionar los movimientos de efectivo en la caja. Todos los movimientos que realices en el punto de venta, incluyendo pagos, devoluciones y ajustes, se registrarán en la caja correspondiente.
