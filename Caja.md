@@ -11,6 +11,7 @@ Además de recibir pagos, la caja también permite realizar amortizaciones de ve
 
 ## Parametrizaciòn de cajas
 Lo primero que debes hacer es dirigirte a la sección de Empresas en el sistema de Darmotos y seleccionar la empresa correspondiente. Una vez dentro de la empresa, tendrás que elegir la sucursal en la que deseas abrir la caja.
+![image](https://user-images.githubusercontent.com/7370358/226511750-9e29e597-3515-47fe-b568-f3b9bb630c91.png)
 
 Es importante destacar que para cada sucursal, se pueden crear múltiples puntos de venta, que son básicamente las diferentes ubicaciones físicas en las que se recibirán pagos. Por lo tanto, antes de abrir la caja, es necesario crear los puntos de venta necesarios.
 
