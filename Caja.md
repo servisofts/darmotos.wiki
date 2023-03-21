@@ -3,7 +3,11 @@
 
 # Módulo de Caja
 ## Introducción
-El módulo de caja de Darmotos es una solución integral diseñada para manejar todos los aspectos relacionados con la caja en una empresa. Desde el registro de entradas y salidas hasta la generación de informes, este módulo cubre todas las necesidades de un departamento de finanzas eficiente.
+Bienvenido a la Wiki del Módulo de Cajas en Darmotos. En esta sección, hablaremos acerca de las diferentes opciones de pago disponibles en la caja de Darmotos, así como de las funciones que ofrece para ayudar en la gestión de pagos y ventas a crédito.
+
+La caja de Darmotos es un elemento fundamental para la gestión de ventas en la empresa, ya que permite recibir y procesar pagos de manera eficiente y segura. Para facilitar el proceso de pago, la caja cuenta con diversas opciones de pago, incluyendo efectivo, transferencia, tarjeta, cheque, pagaré y QR.
+
+Además de recibir pagos, la caja también permite realizar amortizaciones de ventas a crédito, lo que resulta útil para el control de las cuentas por cobrar. En esta Wiki, encontrarás información detallada acerca de cada una de estas funciones y cómo utilizarlas para una gestión efectiva de la caja en Darmotos.
 
 ## Funcionalidades
 
