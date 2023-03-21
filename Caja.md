@@ -57,13 +57,39 @@ El movimiento de apertura es 0 porque en el cierre anterior la caja de cerró co
 
 ![image](https://user-images.githubusercontent.com/7370358/226514824-50a80388-3684-4052-884e-85c98d6aa6f0.png)
 
+Está realizando un ingreso de efectivo a la caja, para esto es necesario seleccionar la cuenta a la que afectará ese moviento.
+
+![image](https://user-images.githubusercontent.com/7370358/226515698-b5897bbc-3857-4c05-96d6-e2ed5f0abb2f.png)
+
+Una vez seleccionada la cuenta ingrese la glosa de la transacción y el monto.
+
+![image](https://user-images.githubusercontent.com/7370358/226515819-763c8969-6f78-43cc-b1e6-710afe2ed330.png)
+
+Luego seleccione el metodo de pago en el que se ingresará a la caja.
+
+![image](https://user-images.githubusercontent.com/7370358/226515911-128c06ed-3b42-4946-81fc-8dea31ae9bb1.png)
+
+El resultado de la caja sería el siguiente.
+
+![image](https://user-images.githubusercontent.com/7370358/226515957-ef2e181d-da26-4f65-b0ee-9f6c044e2e04.png)
+
+
 ### Ingreso de efectivo
 
 ![image](https://user-images.githubusercontent.com/7370358/226515289-549c3753-3d47-44b8-a970-045891cc451d.png)
 
+Este icono es igual el de ingreso de caja con la diferencia que para facilidad del cajero evitamos la ventana de seleccion de tipo de pagos y realizamos la transaccion en efectivo directamente.
+
 ### Egreso de efectivo
 
 ![image](https://user-images.githubusercontent.com/7370358/226515357-f5cc1593-c3bc-4749-9c99-a03dcc5b56fd.png)
+
+Como es de suponese tenemos muchos tipos de egresos de caja, es por esto que la lista cuando seleccionamos el icono es larga. Pero están todas las funciones requeridas en el documento.
+
+![image](https://user-images.githubusercontent.com/7370358/226516234-7304c03a-14dd-4f83-bc62-88b8f44d63b7.png)
+
+De la misma manera que el ingreso, una vez seleccionada la cuenta colocamos la glosa y el monto.
+
 
 ### Deudas de clientes
 
