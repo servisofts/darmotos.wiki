@@ -57,10 +57,10 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 **Etapa 2**
 - [X] [Almacenes](Almacenes)
 - [X] [Productos](Productos)
-- [ ] [Compra](Compra)
-<!--
-- Venta
-- Cobranza
--->
+- [x] [Compra](Compra)
+- [x] Venta
+- [x] [Caja](Caja)
+- [x] Cobranza
+
 
 
