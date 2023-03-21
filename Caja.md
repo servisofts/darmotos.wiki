@@ -37,7 +37,9 @@ Selecciona el punto de venta
 
 ![image](https://user-images.githubusercontent.com/7370358/226512432-8b5d451f-ee56-4992-aabd-ff5d30794fd8.png)
 
+Si alguien está con una caja abierta en el punti de venta seleccionado, usted podra ver la caja abierta, sus movimientos, el cajero que esta trabajando pero no tendra permisos de hacer nada.
 
+![image](https://user-images.githubusercontent.com/7370358/226512890-bb8b7700-4ead-46de-b5c7-f09384a22744.png)
 
 Cuando abres una caja, lo primero que debes hacer es asegurarte de que cuente con la cantidad de efectivo que fue cerrada en la caja anterior. Esto es importante para garantizar una gestión adecuada de los fondos y evitar errores.
 
