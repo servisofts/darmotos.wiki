@@ -53,6 +53,8 @@ El movimiento de apertura es 0 porque en el cierre anterior la caja de cerró co
 
 ## Eventos de la caja
 
+![image](https://user-images.githubusercontent.com/7370358/226514824-50a80388-3684-4052-884e-85c98d6aa6f0.png)
+### Ingereso 
 
 Recuerda que la caja es solo el nombre que se asigna a los movimientos de un punto de venta. Esto significa que la caja no es un objeto físico, sino una herramienta para gestionar el efectivo y los pagos en un punto de venta específico.
 
