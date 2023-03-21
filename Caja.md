@@ -23,7 +23,11 @@ Es importante destacar que para cada sucursal, se pueden crear múltiples puntos
 
 Una vez que hayas creado los puntos de venta, es hora de abrir la caja. Cada punto de venta se corresponde con una caja, por lo que al abrir una caja estás abriendo un punto de venta específico.
 
+### Pasos para abrir caja
 
+Ingresa al icono de caja en el menú principal.
+
+![image](https://user-images.githubusercontent.com/7370358/226512251-f2fe85dd-3195-4589-b45e-0ac444c957ba.png)
 
 Cuando abres una caja, lo primero que debes hacer es asegurarte de que cuente con la cantidad de efectivo que fue cerrada en la caja anterior. Esto es importante para garantizar una gestión adecuada de los fondos y evitar errores.
 
