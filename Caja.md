@@ -43,6 +43,8 @@ Si alguien está con una caja abierta en el punti de venta seleccionado, usted p
 
 Cuando abres una caja, lo primero que debes hacer es asegurarte de que cuente con la cantidad de efectivo que fue cerrada en la caja anterior. Esto es importante para garantizar una gestión adecuada de los fondos y evitar errores.
 
+![image](https://user-images.githubusercontent.com/7370358/226513555-a656adbb-7438-4772-b077-fa9b0feacdca.png)
+
 Una vez que hayas verificado el efectivo en la caja, podrás comenzar a recibir pagos de tus clientes y gestionar los movimientos de efectivo en la caja. Todos los movimientos que realices en el punto de venta, incluyendo pagos, devoluciones y ajustes, se registrarán en la caja correspondiente.
 
 Recuerda que la caja es solo el nombre que se asigna a los movimientos de un punto de venta. Esto significa que la caja no es un objeto físico, sino una herramienta para gestionar el efectivo y los pagos en un punto de venta específico.
