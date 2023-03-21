@@ -9,15 +9,17 @@ La caja de Darmotos es un elemento fundamental para la gestión de ventas en la 
 
 Además de recibir pagos, la caja también permite realizar amortizaciones de ventas a crédito, lo que resulta útil para el control de las cuentas por cobrar. En esta Wiki, encontrarás información detallada acerca de cada una de estas funciones y cómo utilizarlas para una gestión efectiva de la caja en Darmotos.
 
-## Funcionalidades
+## Parametrizaciòn de cajas
+Lo primero que debes hacer es dirigirte a la sección de Empresas en el sistema de Darmotos y seleccionar la empresa correspondiente. Una vez dentro de la empresa, tendrás que elegir la sucursal en la que deseas abrir la caja.
 
-- **Registro de entradas y salidas:** Con este módulo, los usuarios pueden llevar un registro detallado de las entradas y salidas de la caja, incluyendo ventas, compras, pagos y cobros.
+Es importante destacar que para cada sucursal, se pueden crear múltiples puntos de venta, que son básicamente las diferentes ubicaciones físicas en las que se recibirán pagos. Por lo tanto, antes de abrir la caja, es necesario crear los puntos de venta necesarios.
 
-- **Generación de informes:** Además, también pueden generar informes sobre el flujo de efectivo y el rendimiento financiero.
+Una vez que hayas creado los puntos de venta, es hora de abrir la caja. Cada punto de venta se corresponde con una caja, por lo que al abrir una caja estás abriendo un punto de venta específico.
 
-- **Gestión de gastos:** El módulo también permite la gestión de gastos y el control de los mismos.
+Cuando abres una caja, lo primero que debes hacer es asegurarte de que cuente con la cantidad de efectivo que fue cerrada en la caja anterior. Esto es importante para garantizar una gestión adecuada de los fondos y evitar errores.
 
-- **Integración con otros módulos:** El módulo de caja de Darmotos está diseñado para integrarse con otros módulos del sistema, como el de ventas y el de finanzas.
+Una vez que hayas verificado el efectivo en la caja, podrás comenzar a recibir pagos de tus clientes y gestionar los movimientos de efectivo en la caja. Todos los movimientos que realices en el punto de venta, incluyendo pagos, devoluciones y ajustes, se registrarán en la caja correspondiente.
 
-## Conclusión
-En resumen, el módulo de caja de Darmotos es una solución completa y eficiente que ayuda a las empresas a mantener un control preciso y efectivo sobre sus finanzas.
+Recuerda que la caja es solo el nombre que se asigna a los movimientos de un punto de venta. Esto significa que la caja no es un objeto físico, sino una herramienta para gestionar el efectivo y los pagos en un punto de venta específico.
+
+En resumen, abrir una caja en Darmotos es un proceso sencillo que te permitirá gestionar de manera eficiente los pagos y movimientos de efectivo en tus puntos de venta. Asegúrate de seguir los pasos correctamente y de registrar todos los movimientos de efectivo en la caja correspondiente para una gestión adecuada de tus fondos.
