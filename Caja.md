@@ -98,15 +98,51 @@ De la misma manera que el ingreso, una vez seleccionada la cuenta colocamos la g
 
 ![image](https://user-images.githubusercontent.com/7370358/226515391-dbaa315f-8ed5-47c2-9435-3c0fbe1ad990.png)
 
+Una vez ingresa al icono y listamos los clientes y sus deudas.
+
+![image](https://user-images.githubusercontent.com/7370358/226517223-43a0392c-d2a1-4f81-b38f-fac06e1f86a3.png)
+
+Seleccionamos el cliente y nos mostrará sus cuotas pendientes
+
+![image](https://user-images.githubusercontent.com/7370358/226517319-a9e277c2-61e8-4955-924f-ee92a9bc4757.png)
+
+seleccionamos la cuota a amortizar y el metodo de pago.
+
+![image](https://user-images.githubusercontent.com/7370358/226517487-11a4c3ad-27ce-44a3-81bc-4f7e641dd188.png)
+
+Al realizar este pago el dinero ya ingreso a caja, pero todavia no se amortiza en cobranzas, para amortizar por el momento solo es necesario presionar en el icono de pendiente y automaticamente se realizará la amortizacion.
+
+![image](https://user-images.githubusercontent.com/7370358/226517601-f8babc60-c601-44e8-9d55-b4de5dfaae7d.png)
+
+![image](https://user-images.githubusercontent.com/7370358/226517640-2776788a-25d1-4cf8-a5d6-931caa73a364.png)
+
+
 ### Pago de servicios
 
 ![image](https://user-images.githubusercontent.com/7370358/226515478-84cab53c-5092-45c7-b448-72a48367a2a5.png)
+
+Nos muestra un listado de todos nuestros proveedores y pagos pendientes, ya sea de productos como compra de motos cascos etc. o de servicios como ser luz, agua, internet etc. 
+
+![image](https://user-images.githubusercontent.com/7370358/226517755-2511b916-8ddc-4183-b0c7-c6c55cb52d50.png)
+
+Le mostrará una lista de las cuotas que tenemos pendientes de pagar a nuestro proveedor seleccionado.
+
+![image](https://user-images.githubusercontent.com/7370358/226517917-da56cee4-c938-4852-80c0-1c37de3c160c.png)
+
+Seleccionamos la cuota y el metodo de pago.
+
+![image](https://user-images.githubusercontent.com/7370358/226518031-0de0bec5-49db-424f-aa33-9e82e1de955b.png)
 
 
 ### Cierre de caja
 
 ![image](https://user-images.githubusercontent.com/7370358/226515511-23e2f860-559c-4dea-8d7b-5029774f2155.png)
 
+Al momento de cerrar la caja nos muestra un reporte de los movimientos en la caja.
+
+![image](https://user-images.githubusercontent.com/7370358/226518149-1629420d-b154-4b61-b797-6c7618407a60.png)
+
+Al confirmar reparte el dinero en las cuentas parametrizadas.
 
 
 Recuerda que la caja es solo el nombre que se asigna a los movimientos de un punto de venta. Esto significa que la caja no es un objeto físico, sino una herramienta para gestionar el efectivo y los pagos en un punto de venta específico.
