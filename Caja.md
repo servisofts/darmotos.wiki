@@ -90,6 +90,9 @@ Como es de suponese tenemos muchos tipos de egresos de caja, es por esto que la 
 
 De la misma manera que el ingreso, una vez seleccionada la cuenta colocamos la glosa y el monto.
 
+![image](https://user-images.githubusercontent.com/7370358/226516455-8cd7e446-0c16-46ac-8ec2-72d514d42fb4.png)
+
+
 
 ### Deudas de clientes
 
