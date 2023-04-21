@@ -82,22 +82,5 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 [Cobranza](Cobranza)
 
 
-<div class="d-flex flex-wrap">
-
-<div>
-<div><img src="https://user-images.githubusercontent.com/7370358/202836633-c8030183-b5e7-4430-8cac-09f5cea59bef.png" alt="Icono 1" width="50" 
-height="50"></div>
-<div>Usuarios</div>
-</div>
-
-<div>
-<div><img src="https://user-images.githubusercontent.com/7370358/202836633-c8030183-b5e7-4430-8cac-09f5cea59bef.png" alt="Icono 1" width="50" 
-height="50"></div>
-<div>Usuarios</div>
-</div>
-
-<div>
-
-
 
  
