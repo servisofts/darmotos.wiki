@@ -83,7 +83,11 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 
 
 <div class="d-flex flex-wrap flex-md-nowrap">
-<img src="https://user-images.githubusercontent.com/7370358/233515024-a9fe2ec6-e68f-4480-a50b-69b488094ab6.png" alt="Icono 1" width="50" height="50">
+<div>
+<img src="https://user-images.githubusercontent.com/7370358/233515024-a9fe2ec6-e68f-4480-a50b-69b488094ab6.png" alt="Icono 1" width="50" 
+height="50">
+Cobranzas
+</div>
 <img src="https://user-images.githubusercontent.com/7370358/233515024-a9fe2ec6-e68f-4480-a50b-69b488094ab6.png" alt="Icono 1" width="50" height="50">
 <img src="https://user-images.githubusercontent.com/7370358/233515024-a9fe2ec6-e68f-4480-a50b-69b488094ab6.png" alt="Icono 1" width="50" height="50">
 </div>
