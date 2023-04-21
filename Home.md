@@ -48,7 +48,7 @@ Los siguientes módulos fueron pactados bajo contrato
 A continuación te mostramos detalladamente los módulos que incluyen el sistema, puedes seleccionar cualquier módulo para verlo en detalle.
 
 **Etapa 1**
-- [X] [Usuarios](Usuarios)
+![usuario_icon](https://user-images.githubusercontent.com/7370358/202836633-c8030183-b5e7-4430-8cac-09f5cea59bef.png) [Usuarios](Usuarios)
 - [X] [Roles Permisos](RolesPermisos)
 - [X] [Sucursales](Sucursales)
 - [X] [Clientes](Clientes)
