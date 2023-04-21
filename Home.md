@@ -50,11 +50,11 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 
 
 ![usuario_icon](https://user-images.githubusercontent.com/7370358/202836633-c8030183-b5e7-4430-8cac-09f5cea59bef.png)
+![188765588-575886e9-4970-434b-aaf6-5b34c01f9985](https://user-images.githubusercontent.com/7370358/202836904-ee8ca4b4-6e71-486c-be7a-8e8e3718c3eb.png)
 
 [Usuarios](Usuarios)
 
 
-![188765588-575886e9-4970-434b-aaf6-5b34c01f9985](https://user-images.githubusercontent.com/7370358/202836904-ee8ca4b4-6e71-486c-be7a-8e8e3718c3eb.png)
 
 [Roles Permisos](RolesPermisos)
 
