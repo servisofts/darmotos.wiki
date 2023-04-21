@@ -52,12 +52,18 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 ![usuario_icon](https://user-images.githubusercontent.com/7370358/202836633-c8030183-b5e7-4430-8cac-09f5cea59bef.png)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![188765588-575886e9-4970-434b-aaf6-5b34c01f9985](https://user-images.githubusercontent.com/7370358/202836904-ee8ca4b4-6e71-486c-be7a-8e8e3718c3eb.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![Screenshot from 2022-11-30 02-35-57](https://user-images.githubusercontent.com/7370358/204724917-4e9aabfa-ace4-450d-8d62-6b1424e4f1f8.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 ![image](https://user-images.githubusercontent.com/7370358/188764097-830025af-23da-4f8a-b8fd-31763cf8b3ca.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
 [Usuarios](Usuarios)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [Roles Permisos](RolesPermisos)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [Sucursales](Sucursales)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [Clientes](Clientes)
 
 
