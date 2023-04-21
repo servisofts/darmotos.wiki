@@ -85,3 +85,5 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 
 
 
+
+ <img src="https://user-images.githubusercontent.com/7370358/233515024-a9fe2ec6-e68f-4480-a50b-69b488094ab6.png" alt="Icono 1" width="50" height="50">
