@@ -26,3 +26,9 @@ Al seleccionar un rol ingresará a su panel administrativo donde podrá:
 - Permisos del rol
    
 ![WhatsApp Image 2022-11-07 at 3 15 43 AM](https://user-images.githubusercontent.com/7370358/200259542-8c72a35f-2aee-4c69-b256-fcccf2d1bb07.jpeg)
+
+Usted debera asignar diferentes permisos a las paginas que tiene acceso un rol, por lo tanto todos los usuarios que tienen un rol tendran los permisos de sus roles asignados.
+
+
+![WhatsApp Image 2023-04-20 at 9 10 24 PM](https://user-images.githubusercontent.com/7370358/233517671-0f0f1ad8-19e6-4e1d-b626-ce623ec925fb.jpeg)
+
