@@ -58,9 +58,9 @@ A continuación te mostramos detalladamente los módulos que incluyen el sistema
 - [X] [Almacenes](Almacenes)
 - [X] [Productos](Productos)
 - [x] [Compra](Compra)
-- [x] Venta
+- [x] [Venta](Venta)
 - [x] [Caja](Caja)
-- [x] Cobranza
+- [x] [Cobranza](Cobranza)
 
 
 
