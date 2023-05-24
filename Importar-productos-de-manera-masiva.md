@@ -33,17 +33,19 @@ Nuestro equipo de ingeniería ha desarrollado un procedimiento sencillo y eficaz
 
 **Paso 11:** Una vez exportado el docuemnto con sus respectivas llaves, debera ser llenado de manera correcta.
 
-**Paso 12:** 
+**Paso 12:** Una vez llenado y revisado el documento excel en el mismo lugar donde exporta el excel existe un texto import, al dar click aparece una ventana donde puede subir el excel con las llaves correctas.
 
-**Paso 13:** 
+**Paso 13:** UNa vez finalizado ya deberia tener los productos en su almacen.
 
-**Paso 14:** 
 
-**Paso 15:** 
+**Observaciones:**
 
-**Paso 16:** 
+- Primeramente pedir disculpas por los inconvenientes, ya que el sistema deberia haber identificado que se estaba subiendo un excel arbitrariamente (ya esta resuelto).
 
-**Paso 17:** 
+- Explicar que es imposible que el sistema adivine el formato de un excel arbitrario ya que no tiene capacidad de raciocinio, por lo que es indispensable descargar el modelo llenarlo y subirlo.
+
+- Explicar que siempre se tiene precio de venta contado y credito, si en este caso usted maneja el mismo precio de venta al contado y al credito tendra que colocar el mismo dos veces, ya que es muy posible que en alguna ocacion quiera vender algun producto mas caro cuando sea al credito, (recalcar que los intereses son aparte)
+
 
 Apreciamos profundamente su confianza en Servisofts Srl. y esperamos que este procedimiento simplificado ayude a Darmotos Srl. a optimizar la gestión de sus almacenes.
 
