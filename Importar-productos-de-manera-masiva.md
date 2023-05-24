@@ -17,7 +17,7 @@ Nuestro equipo de ingeniería ha desarrollado un procedimiento sencillo y eficaz
 
 **Paso 3:** Seleccionar el almacen al cual realizo la compra
 
-**Paso 4:** Dar clicl en el icono de Recpcion de compra
+**Paso 4:** Dar click en el icono de Recpcion de compra
 
 **Paso 5:** Seleccione la lista de productos que desea importar
 
@@ -35,7 +35,7 @@ Nuestro equipo de ingeniería ha desarrollado un procedimiento sencillo y eficaz
 
 **Paso 12:** Una vez llenado y revisado el documento excel en el mismo lugar donde exporta el excel existe un texto import, al dar click aparece una ventana donde puede subir el excel con las llaves correctas.
 
-**Paso 13:** UNa vez finalizado ya deberia tener los productos en su almacen.
+**Paso 13:** Una vez finalizado ya deberia tener los productos en su almacen.
 
 
 **Observaciones:**
