@@ -3,7 +3,7 @@ A la atención de:
 **Lic. Elen Sosa Sauceso**  
 **CEO, Darmotos Srl.**
 
-**Fecha: 23 de mayo de 2023**
+**Fecha: 24 de mayo de 2023**
 
 Estimado Lic. Elen Sosa Sauceso,
 
